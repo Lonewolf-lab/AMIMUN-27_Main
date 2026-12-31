@@ -72,7 +72,7 @@ export const GUIDING_LIGHT_DATA: GuidingLightCategory[] = [
       {
         name: "Dr. S.K. Srivastava",
         role: "Sr. Director, Vice President AFDD & Advisor at FPO; Domain Head – Education AUUP",
-        image: "/our guiding light/sk-srivastava.png",
+        image: "/our guiding light/sk-srivastava.png?v=2",
       },
       {
         name: "Prof. (Dr.) Alpana Kakkar",
@@ -103,7 +103,7 @@ export const GUIDING_LIGHT_DATA: GuidingLightCategory[] = [
       {
         name: "Prof. (Dr.) Laxmi Ahuja",
         role: "Officiating Dean Students' Welfare, Chairperson",
-        image: "/our guiding light/dr laxmi.jpeg",
+        image: "/our guiding light/dr laxmi.jpeg?v=2",
       },
       {
         name: "Dr. Ruchi Tandon",
@@ -113,37 +113,37 @@ export const GUIDING_LIGHT_DATA: GuidingLightCategory[] = [
       {
         name: "Dr. Lakhwinder Kaur Dhillon",
         role: "Professor, ABS",
-        image: "/our guiding light/lakhwinder-kaur-dhillon.png",
+        image: "/our guiding light/lakhwinder-kaur-dhillon.png?v=2",
       },
       {
         name: "Prof. (Dr.) Garima Aggarwal",
         role: "Professor, ASET",
-        image: "/our guiding light/garima-aggarwal.jpeg",
+        image: "/our guiding light/garima-aggarwal.jpeg?v=2",
       },
       {
         name: "Dr. Chhaya Chordia",
         role: "Director General Administration (Hostel)",
-        image: "/our guiding light/chhaya-chordia.jpeg",
+        image: "/our guiding light/chhaya-chordia.jpeg?v=2",
       },
       {
         name: "Mr. Gaurav Gupta",
         role: "VP at Amity University",
-        image: "/our guiding light/gaurav-gupta.png",
+        image: "/our guiding light/mr gauravh.jpg.jpeg",
       },
       {
         name: "Dr. Anjani Kumar Bhatnagar",
         role: "Additional Director & Head – Campus Placement",
-        image: "/our guiding light/anjani-kumar-bhatnagar.jpeg",
+        image: "/our guiding light/anjani-kumar-bhatnagar.jpeg?v=2",
       },
       {
         name: "Dr. Archana Sharma",
         role: "Associate Professor, AIFS",
-        image: "/our guiding light/archana-sharma.jpeg",
+        image: "/our guiding light/archana-sharma.jpeg?v=2",
       },
       {
         name: "Dr. Rajbala Simon",
         role: "Associate Professor, AIIT",
-        image: "/our guiding light/rajmala.jpg",
+        image: "/our guiding light/rajmala.jpg?v=2",
       },
       {
         name: "Dr. Neha Jain",
@@ -153,22 +153,22 @@ export const GUIDING_LIGHT_DATA: GuidingLightCategory[] = [
       {
         name: "Dr. Sunishtha Dhaka",
         role: "Assistant Prof, ASB",
-        image: "/our guiding light/sunishtha-dhaka.jpeg",
+        image: "/our guiding light/sunishtha-dhaka.jpeg?v=2",
       },
       {
         name: "Dr. Kinshuki Srivastava",
         role: "Assistant Professor, AICC",
-        image: "/our guiding light/kinshuki-srivastava.jpeg",
+        image: "/our guiding light/kinshuki-srivastava.jpeg?v=2",
       },
       {
         name: "Dr. Shubhra Dixit",
         role: "Assistant Professor, Department of ECE",
-        image: "/our guiding light/dr-shubhra-dixit.jpg",
+        image: "/our guiding light/dr-shubhra-dixit.jpg?v=2",
       },
       {
         name: "Dr. Shreesh K. Pathak",
         role: "Assistant Professor, AIIS",
-        image: "/our guiding light/shreesh-k-pathak.jpeg",
+        image: "/our guiding light/shreesh-k-pathak.jpeg?v=2",
       },
     ],
   },
