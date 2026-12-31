@@ -64,7 +64,7 @@ export function TestimonialQuote() {
                 </div>
               </div>
               <div className={styles.identity}>
-                <span className={styles.name}>Saksham Shivashish</span>
+                <span className={styles.name}>Saksham Shivasish</span>
                 <span className={styles.designation}>Secretary-General</span>
                 <span className={styles.identityRule} aria-hidden="true" />
                 <p className={styles.motto}>Sapientia ad Actionem<br /><span>From wisdom to action.</span></p>
@@ -74,7 +74,7 @@ export function TestimonialQuote() {
           <div className={styles.letter}>
             <blockquote data-message-reveal className={styles.openingQuote}><span className={styles.quoteMark} aria-hidden="true">“</span><p>{OPENING_QUOTE}</p></blockquote>
             {[...ALONGSIDE_PARAGRAPHS, ...BELOW_PARAGRAPHS].map((paragraph, index) => <p data-message-reveal key={index} className={`${styles.para} ${index === 0 ? styles.lead : ""}`}>{paragraph}</p>)}
-            <div data-message-reveal className={styles.signoff}><span>Saksham Shivashish</span><small>Secretary-General, AMIMUN&apos;27</small></div>
+            <div data-message-reveal className={styles.signoff}><span>Saksham Shivasish</span><small>Secretary-General, AMIMUN&apos;27</small></div>
           </div>
         </div>
       </div>
