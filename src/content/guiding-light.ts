@@ -103,7 +103,7 @@ export const GUIDING_LIGHT_DATA: GuidingLightCategory[] = [
       {
         name: "Prof. (Dr.) Laxmi Ahuja",
         role: "Officiating Dean Students' Welfare, Chairperson",
-        image: "/our guiding light/laxmi-ahuja.jpg",
+        image: "/our guiding light/dr laxmi.jpeg",
       },
       {
         name: "Dr. Ruchi Tandon",
