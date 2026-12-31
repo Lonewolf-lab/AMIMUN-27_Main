@@ -68,6 +68,17 @@ h6, .h6 {
   line-height: 1.4;
 }
 
+/* Hide native browser scrollbar (top .scroll-progress bar serves as indicator) */
+html, body {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar,
+body::-webkit-scrollbar {
+  display: none;
+}
+
 /* Lenis Smooth Scroll Rules */
 html.lenis, html.lenis body {
   height: auto;
