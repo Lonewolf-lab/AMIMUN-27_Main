@@ -46,11 +46,9 @@
 }
 
 .isOpen {
-  background-color: transparent !important;
-  border-color: transparent !important;
-  box-shadow: none !important;
-  backdrop-filter: none !important;
-  -webkit-backdrop-filter: none !important;
+  background-color: rgba(247, 246, 242, 0.96);
+  border-color: var(--color-border);
+  box-shadow: 0 8px 32px rgba(4, 18, 47, 0.25);
 }
 
 .logoLink {
@@ -90,7 +88,7 @@
 
 .isOpen .logoSvg path,
 .isOpen .logoSvg rect {
-  fill: #ffffff;
+  fill: #0c388d;
 }
 
 .menuButton {
@@ -111,11 +109,11 @@
   letter-spacing: 0.05em;
   font-weight: 400;
   color: var(--color-text-primary);
-  transition: color 0.3s ease;
+  transition: color 0.6s ease;
 }
 
 .isOpen .menuText {
-  color: #ffffff;
+  color: var(--color-text-primary);
 }
 
 .menuLines {
@@ -130,17 +128,17 @@
   width: 100%;
   height: 1px;
   background-color: var(--color-text-primary);
-  transition: transform 0.3s cubic-bezier(0.19, 1, 0.22, 1), background-color 0.3s ease;
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1), background-color 0.6s ease;
 }
 
 .isOpen .line:first-child {
   transform: translateY(4px) rotate(12deg);
-  background-color: #ffffff;
+  background-color: var(--color-text-primary);
 }
 
 .isOpen .line:last-child {
   transform: translateY(-4px) rotate(-12deg);
-  background-color: #ffffff;
+  background-color: var(--color-text-primary);
 }
 
 @media (max-width: 767px) {

@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect, useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { NavigationOverlay } from "@/components/layout/NavigationOverlay/NavigationOverlay";
 import { AMIMUNLogoStatic } from "@/components/logo/AMIMUNLogo";
@@ -10,6 +10,7 @@ export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
   const [isFooterInView, setIsFooterInView] = useState(false);
   const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const [menuOrigin, setMenuOrigin] = useState<{ x: number; y: number } | null>(null);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -38,7 +39,18 @@ export function Header() {
     };
   }, []);
 
-  const toggleMenu = () => setIsMenuOpen((prev) => !prev);
+  const menuLinesRef = useRef<HTMLDivElement>(null);
+
+  const toggleMenu = () => {
+    if (menuLinesRef.current) {
+      const rect = menuLinesRef.current.getBoundingClientRect();
+      setMenuOrigin({
+        x: Math.round(rect.left + rect.width / 2),
+        y: Math.round(rect.top + rect.height / 2),
+      });
+    }
+    setIsMenuOpen((prev) => !prev);
+  };
 
   return (
     <>
@@ -67,7 +79,7 @@ export function Header() {
               aria-label={isMenuOpen ? "Close navigation menu" : "Open navigation menu"}
             >
               <span className={styles.menuText}>{isMenuOpen ? "Close" : "Menu"}</span>
-              <div className={styles.menuLines}>
+              <div ref={menuLinesRef} className={styles.menuLines}>
                 <div className={styles.line} />
                 <div className={styles.line} />
               </div>
@@ -76,7 +88,11 @@ export function Header() {
         </div>
       </header>
 
-      <NavigationOverlay isOpen={isMenuOpen} onClose={() => setIsMenuOpen(false)} />
+      <NavigationOverlay
+        isOpen={isMenuOpen}
+        onClose={() => setIsMenuOpen(false)}
+        origin={menuOrigin}
+      />
     </>
   );
 }
