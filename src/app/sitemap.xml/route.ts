@@ -1,30 +1,28 @@
 import { NextResponse } from "next/server";
-import { getAllProjects } from "@/lib/content";
+import { ALL_COMMITTEES } from "@/content/committees";
 
-const BASE_URL = "https://www.havenconstructions.com.au";
+const BASE_URL = "https://amimun.in";
 
 export function GET() {
-  const projects = getAllProjects();
-
   const staticUrls = [
-    "",
-    "/projects",
-    "/about",
-    "/expertise",
-    "/for-architects",
-    "/contact",
+    { path: "", changefreq: "weekly", priority: "1.0" },
+    { path: "/about", changefreq: "monthly", priority: "0.8" },
+    { path: "/beyond-amimun", changefreq: "monthly", priority: "0.8" },
+    { path: "/committees", changefreq: "weekly", priority: "0.9" },
+    { path: "/guiding-light", changefreq: "monthly", priority: "0.8" },
+    { path: "/team", changefreq: "monthly", priority: "0.8" },
   ];
 
   const now = new Date().toISOString();
 
   let xml = `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n`;
 
-  staticUrls.forEach((route) => {
-    xml += `  <url>\n    <loc>${BASE_URL}${route}</loc>\n    <lastmod>${now}</lastmod>\n    <changefreq>${route === "" || route === "/projects" ? "weekly" : "monthly"}</changefreq>\n    <priority>${route === "" ? "1.0" : route === "/projects" || route === "/contact" ? "0.9" : "0.8"}</priority>\n  </url>\n`;
+  staticUrls.forEach(({ path, changefreq, priority }) => {
+    xml += `  <url>\n    <loc>${BASE_URL}${path}</loc>\n    <lastmod>${now}</lastmod>\n    <changefreq>${changefreq}</changefreq>\n    <priority>${priority}</priority>\n  </url>\n`;
   });
 
-  projects.forEach((project) => {
-    xml += `  <url>\n    <loc>${BASE_URL}/projects/${project.slug}</loc>\n    <lastmod>${now}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
+  ALL_COMMITTEES.forEach((committee) => {
+    xml += `  <url>\n    <loc>${BASE_URL}/committees/${committee.slug}</loc>\n    <lastmod>${now}</lastmod>\n    <changefreq>monthly</changefreq>\n    <priority>0.8</priority>\n  </url>\n`;
   });
 
   xml += `</urlset>`;
