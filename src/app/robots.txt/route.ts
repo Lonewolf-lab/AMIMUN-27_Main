@@ -5,7 +5,7 @@ export function GET() {
 Allow: /
 Disallow: /api/
 
-Sitemap: https://www.havenconstructions.com.au/sitemap.xml`;
+Sitemap: https://amimun.in/sitemap.xml`;
 
   return new NextResponse(robotsTxt, {
     headers: {
