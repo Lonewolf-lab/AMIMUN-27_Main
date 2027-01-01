@@ -47,7 +47,7 @@ export const OFFLINE_COMMITTEES: Committee[] = [
     name: "UNCTC",
     fullName: "United Nations Counter-Terrorism Committee",
     slug: "unctc",
-    logo: "/committees/unctc.svg",
+    logo: "/committees/unctc.png",
     mode: "Offline",
     info: "Established by UN Security Council Resolution 1373 following the September 2001 attacks, the Counter-Terrorism Committee monitors member states' efforts to prevent terrorist acts. It works to strengthen national legal frameworks, choke off terror financing, tighten border controls, and foster international intelligence and judicial cooperation.",
     agenda:
@@ -57,7 +57,7 @@ export const OFFLINE_COMMITTEES: Committee[] = [
     name: "UNOOSA",
     fullName: "United Nations Office for Outer Space Affairs",
     slug: "unoosa",
-    logo: "/committees/unoosa.svg",
+    logo: "/committees/unoosa.png",
     mode: "Offline",
     info: "UNOOSA promotes international cooperation in the peaceful uses and exploration of outer space. It supports the implementation of international space law, facilitates global access to space science and technology, and works to preserve a safe, secure, and sustainable orbital environment for all nations.",
     agenda:
@@ -68,7 +68,7 @@ export const OFFLINE_COMMITTEES: Committee[] = [
     fullName:
       "United Nations General Assembly – Social, Humanitarian and Cultural Committee",
     slug: "unga-sochum",
-    logo: "/committees/unga-sochum.svg",
+    logo: "/committees/unga-sochum.png",
     mode: "Offline",
     info: "The Third Committee of the UN General Assembly examines fundamental questions of human rights, humanitarian affairs, and social development. Its debates address refugee protection, indigenous rights, the advancement of women, protection of children, and the elimination of racial and religious discrimination.",
     agenda:
@@ -98,7 +98,7 @@ export const OFFLINE_COMMITTEES: Committee[] = [
     name: "Lok Sabha",
     fullName: "Lok Sabha — House of the People",
     slug: "lok-sabha",
-    logo: "/committees/lok%20sabha.png",
+    logo: "/committees/lok-sabha.png",
     mode: "Offline",
     info: "The lower house of India's bicameral Parliament, the Lok Sabha represents the citizens of India through directly elected Members of Parliament. It drafts and passes national legislation, oversees the union executive, debates constitutional questions, and shapes India's domestic and federal policy direction.",
     agenda:
@@ -109,7 +109,7 @@ export const OFFLINE_COMMITTEES: Committee[] = [
     fullName:
       "United Nations General Assembly – Economic and Financial Committee",
     slug: "unga-ecofin",
-    logo: "/committees/unga-ecofin.svg",
+    logo: "/committees/unga-ecofin.png",
     mode: "Offline",
     info: "The Second Committee of the UN General Assembly focuses on global economic policy, financial stability, international trade, debt sustainability, and development financing. It brings member states together to address macroeconomic challenges and build inclusive, resilient global financial systems.",
     agenda:
@@ -140,7 +140,7 @@ export const OFFLINE_COMMITTEES: Committee[] = [
     name: "AIPPM",
     fullName: "All India Political Parties Meet",
     slug: "aippm",
-    logo: "/committees/aippm.svg",
+    logo: "/committees/aippm.png",
     mode: "Offline",
     info: "A dynamic Indian political forum modeled on multi-party consultations outside formal parliamentary procedure, AIPPM brings together representatives across the political spectrum to engage in sharp, uninhibited debate on national governance, constitutional reform, and pressing socio-political issues.",
     agenda:
