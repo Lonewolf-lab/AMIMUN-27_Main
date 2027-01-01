@@ -1,3 +1,4 @@
+import type { Metadata } from "next";
 import { HomeMotion } from "@/components/animations/HomeMotion";
 import { Hero } from "@/components/home/Hero/Hero";
 import { CommitteeMarquee } from "@/components/home/CommitteeMarquee/CommitteeMarquee";
@@ -15,6 +16,27 @@ import { Emblem } from "@/components/home/Emblem/Emblem";
 import { Moments } from "@/components/home/Moments/Moments";
 import { Partners } from "@/components/home/Partners/Partners";
 import styles from "./page.module.css";
+
+export const metadata: Metadata = {
+  alternates: {
+    canonical: "/",
+  },
+  openGraph: {
+    title: "AMIMUN'27 — Amity International Model United Nations",
+    description:
+      "Where diplomacy, dialogue, and discipline meet to shape tomorrow's global leaders. 15–17 January 2027 at Amity University, Noida.",
+    url: "/",
+    type: "website",
+    images: ["/amimun-logo.png"],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "AMIMUN'27 — Amity International Model United Nations",
+    description:
+      "Where diplomacy, dialogue, and discipline meet to shape tomorrow's global leaders.",
+    images: ["/amimun-logo.png"],
+  },
+};
 
 export default function HomePage() {
   return (
