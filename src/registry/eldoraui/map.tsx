@@ -32,7 +32,7 @@ export function Map() {
     <motion.div initial="idle" whileInView="active" whileHover="active" viewport={{ once: true, amount: 0.25 }} variants={{ idle: {}, active: {} }} aria-hidden="true" className={styles.map}>
       <div className={styles.background} />
       <div className={styles.markers}>
-        <Marker src="/committees/unctc.svg" top={96} offset={-128} delay={0.15} />
+        <Marker src="/committees/unctc.png" top={96} offset={-128} delay={0.15} />
         <Marker src="/committees/WHO.png" top={160} offset={-16} delay={0.4} />
         <Marker src="/committees/unicef.png" top={144} offset={96} delay={0.3} />
         <Marker src="/committees/unhrc.png" top={192} offset={64} delay={0.6} />
