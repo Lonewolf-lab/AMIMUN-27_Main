@@ -14,12 +14,16 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://amimun.in"),
   title: {
     default: "AMIMUN'27 — Amity International Model United Nations",
     template: "%s | AMIMUN'27",
   },
   description:
     "Amity International Model United Nations 2027 (16th Edition) — Where diplomacy, dialogue, and discipline meet to shape tomorrow's global leaders.",
+  alternates: {
+    canonical: "/",
+  },
   icons: {
     icon: "/Amity_University_logo.png",
     shortcut: "/Amity_University_logo.png",
@@ -47,15 +51,23 @@ export const metadata: Metadata = {
     title: "AMIMUN'27 — Amity International Model United Nations",
     description:
       "Where diplomacy, dialogue, and discipline meet to shape tomorrow's global leaders. 15–17 January 2027 at Amity University, Noida.",
+    url: "https://amimun.in",
     siteName: "AMIMUN'27",
     locale: "en_IN",
     type: "website",
+    images: [
+      {
+        url: "/amimun-logo.png",
+        alt: "AMIMUN'27 — Amity International Model United Nations",
+      },
+    ],
   },
   twitter: {
     card: "summary_large_image",
     title: "AMIMUN'27 — Amity International Model United Nations",
     description:
       "Where diplomacy, dialogue, and discipline meet to shape tomorrow's global leaders.",
+    images: ["/amimun-logo.png"],
   },
   robots: {
     index: true,
