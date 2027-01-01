@@ -28,9 +28,41 @@ export async function generateMetadata({
     return { title: "Committee Not Found" };
   }
 
+  const description = `${committee.fullName} (${committee.mode}) — ${committee.agenda}`;
+  const path = `/committees/${committee.slug}`;
+
   return {
     title: committee.name,
-    description: `${committee.fullName} — ${committee.agenda}`,
+    description,
+    keywords: [
+      committee.name,
+      committee.fullName,
+      "AMIMUN'27",
+      "AMIMUN committees",
+      `${committee.mode} MUN committee`,
+      "Amity International Model United Nations",
+    ],
+    alternates: {
+      canonical: path,
+    },
+    openGraph: {
+      title: `${committee.name} — ${committee.fullName} | AMIMUN'27`,
+      description,
+      url: path,
+      type: "website",
+      images: [
+        {
+          url: committee.logo,
+          alt: `${committee.name} emblem`,
+        },
+      ],
+    },
+    twitter: {
+      card: "summary_large_image",
+      title: `${committee.name} | AMIMUN'27`,
+      description,
+      images: [committee.logo],
+    },
   };
 }
 
